@@ -1,3 +1,2 @@
-Controle de Jornada v1.0
-Publique os arquivos na raiz do GitHub Pages via HTTPS. Instale pelo Chrome Android.
-Jornada 8h24, almoço 96 min, meta semanal 42h. Registros locais, exporte CSV. Alertas dependem de aplicativo ativo e permissões. Jornadas no mesmo dia; saldo estimado.
+Controle de Jornada v1.3
+Publique os arquivos na raiz do GitHub Pages. Ajustes: configure os quatro alertas e teste o som. Alertas dependem do aplicativo aberto e do Android. Exporte o histórico antes de atualizar.
