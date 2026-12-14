@@ -1,3 +1,3 @@
-Lunch Control v3.0
+Controle de Jornada v1.0
 Publique os arquivos na raiz do GitHub Pages via HTTPS. Instale pelo Chrome Android.
 Jornada 8h24, almoço 96 min, meta semanal 42h. Registros locais, exporte CSV. Alertas dependem de aplicativo ativo e permissões. Jornadas no mesmo dia; saldo estimado.
